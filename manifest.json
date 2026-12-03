@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "U-NEXT to MyAnimeList Linker",
+  "version": "1.0.0",
+  "description": "U-NEXTの作品ページからMyAnimeListの該当ページへワンクリックで移動する拡張機能",
+  "content_scripts": [
+    {
+      "matches": ["https://video.unext.jp/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
